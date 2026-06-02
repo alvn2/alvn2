@@ -1,49 +1,46 @@
 
-# Hey, I'm Alvn 👋
 
-**Full-Stack Developer · DevLink Technologies · Nairobi, Kenya**
+# Alvine Mugo
 
-I build web products that work in the real world — M-Pesa integrations,
-GPS tracking systems, e-commerce, and everything in between.
-Founder of **[DevLink Technologies](https://devlinktechnologies.co.ke)**,
-where I turn ideas into shipped software.
+**Full-Stack Engineer · Founder · Nairobi, Kenya**
 
-Currently deep in **GoSwift** — a matatu SACCO platform with GPS tracking,
-QR boarding passes, and M-Pesa fare-locking.
-Also studying CS50 and AI/Mobile Dev at PLP.
+
 
 ---
 
-### 🛠 Tech Stack
+I build products people actually use. From GPS fleet tracking to M-Pesa
+checkout flows — if it solves a real Kenyan problem, I'm interested.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+Founder of **[DevLink Technologies](https://devlinktechnologies.co.ke)**.
+Currently building **GoSwift**, a full platform for matatu SACCOs.
 
 ---
 
-### 🚀 Live Projects
+**Stack**
 
-| Project | Stack | Link |
-|---|---|---|
-| GoSwift | Next.js · Fastify · Prisma · M-Pesa | 🔒 Private |
-| foty.co.ke | WordPress · WooCommerce | [Live ↗](https://foty.co.ke) |
-| smartcardscentre.co.ke | WordPress · SEO | [Live ↗](https://smartcardscentre.co.ke) |
-| gamesandconsoles.co.ke | WordPress · WooCommerce | [Live ↗](https://gamesandconsoles.co.ke) |
-
----
-
-### 📫 Reach me
-
-- 🌐 [devlinktechnologies.co.ke](https://devlinktechnologies.co.ke)
-- 📧 info@devlinktechnologies.co.ke
-- 📱 +254 704 218 119
+![TypeScript](https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-111?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111?style=flat-square&logo=nextdotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-111?style=flat-square&logo=fastify&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-111?style=flat-square&logo=prisma&logoColor=white)
+![M-Pesa](https://img.shields.io/badge/M--Pesa-00A651?style=flat-square&logoColor=white)
 
 ---
 
-*Building in Nairobi. Shipping real things.* 🇰🇪
+**Projects**
+
+**GoSwift** — Matatu SACCO platform · GPS tracking · QR boarding · M-Pesa fare-locking
+
+**foty.co.ke** — E-commerce · [Live ↗](https://foty.co.ke)
+
+**smartcardscentre.co.ke** — Corporate site + SEO · [Live ↗](https://smartcardscentre.co.ke)
+
+**gamesandconsoles.co.ke** — E-commerce · [Live ↗](https://gamesandconsoles.co.ke)
+
+---
+
+
+
+[devlinktechnologies.co.ke](https://devlinktechnologies.co.ke) · info@devlinktechnologies.co.ke
+
